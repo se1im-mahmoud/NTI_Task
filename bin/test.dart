@@ -41,5 +41,4 @@ void main() {
   Employee e1 = Employee(salary: 1000);
   Developer dev1 = Developer(salary: 2000);
   Designer des1 = Designer(salary: 2000);
-  howToWork(e1);
 }
